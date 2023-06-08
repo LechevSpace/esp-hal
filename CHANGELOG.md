@@ -35,10 +35,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplify the `Delay` driver, derive `Clone` and `Copy` (#568)
 - Add `embassy_serial` and `embassy_wait` examples for ESP32-H2 (#569)
 - Fix Async GPIO not disabling interupts on chips with multiple banks (#572)
-- Add unified field-based efuse access
+- Add unified field-based efuse access (#567)
 - Add `timer_interrupt` example in ESP32-H2 and refactor `clk_src` configuration (#576)
 - Move `esp-riscv-rt` into esp-hal (#578)
 - Add initial implementation of radio clocks for ESP32-H2 (#577)
+- Add ADC calibration implementation for a riscv chips (#555)
 
 ### Changed
 
